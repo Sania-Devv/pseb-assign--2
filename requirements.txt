@@ -1,6 +1,6 @@
-@"
 pandas
 numpy
 pytest
 streamlit
-"@ | Set-Content requirements.txt
+matplotlib
+seaborn
