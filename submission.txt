@@ -1,4 +1,3 @@
 Name: Sania
-Trainee ID: TRN-2026-005679 
-GitHub Repository:
-https://github.com/Sania-Devv/pseb-assign–2
+Student ID (Trainee ID): TRN-2026-005679
+GitHub Repository: https://github.com/Sania-Devv/pseb-assign--2
